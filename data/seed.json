@@ -1,0 +1,1533 @@
+{
+  "clubs": [
+    {
+      "name": "Arsenal",
+      "logo": "assets/clubs/arsenal.png",
+      "id": "arsenal",
+      "players": [
+        {
+          "id": "arsenal-01",
+          "name": "Henry",
+          "club": "arsenal",
+          "image": "assets/players/arsenal-01.png",
+          "position": "—"
+        },
+        {
+          "id": "arsenal-02",
+          "name": "Eto'o",
+          "club": "arsenal",
+          "image": "assets/players/arsenal-02.png",
+          "position": "—"
+        },
+        {
+          "id": "arsenal-03",
+          "name": "Haaland",
+          "club": "arsenal",
+          "image": "assets/players/arsenal-03.png",
+          "position": "—"
+        },
+        {
+          "id": "arsenal-04",
+          "name": "Raúl",
+          "club": "arsenal",
+          "image": "assets/players/arsenal-04.png",
+          "position": "—"
+        },
+        {
+          "id": "arsenal-05",
+          "name": "Vinícius Júnior",
+          "club": "arsenal",
+          "image": "assets/players/arsenal-05.png",
+          "position": "—"
+        },
+        {
+          "id": "arsenal-06",
+          "name": "Dembélé",
+          "club": "arsenal",
+          "image": "assets/players/arsenal-06.png",
+          "position": "—"
+        },
+        {
+          "id": "arsenal-07",
+          "name": "Cantona",
+          "club": "arsenal",
+          "image": "assets/players/arsenal-07.png",
+          "position": "—"
+        },
+        {
+          "id": "arsenal-08",
+          "name": "Dani Olmo",
+          "club": "arsenal",
+          "image": "assets/players/arsenal-08.png",
+          "position": "—"
+        },
+        {
+          "id": "arsenal-09",
+          "name": "Mikel Merino",
+          "club": "arsenal",
+          "image": "assets/players/arsenal-09.png",
+          "position": "—"
+        },
+        {
+          "id": "arsenal-10",
+          "name": "Szoboszlai",
+          "club": "arsenal",
+          "image": "assets/players/arsenal-10.png",
+          "position": "—"
+        },
+        {
+          "id": "arsenal-11",
+          "name": "McKennie",
+          "club": "arsenal",
+          "image": "assets/players/arsenal-11.png",
+          "position": "—"
+        },
+        {
+          "id": "arsenal-12",
+          "name": "Rice",
+          "club": "arsenal",
+          "image": "assets/players/arsenal-12.png",
+          "position": "—"
+        },
+        {
+          "id": "arsenal-13",
+          "name": "João Neves",
+          "club": "arsenal",
+          "image": "assets/players/arsenal-13.png",
+          "position": "—"
+        },
+        {
+          "id": "arsenal-14",
+          "name": "Tonali",
+          "club": "arsenal",
+          "image": "assets/players/arsenal-14.png",
+          "position": "—"
+        },
+        {
+          "id": "arsenal-15",
+          "name": "Kimmich",
+          "club": "arsenal",
+          "image": "assets/players/arsenal-15.png",
+          "position": "—"
+        },
+        {
+          "id": "arsenal-16",
+          "name": "Amadou Onana",
+          "club": "arsenal",
+          "image": "assets/players/arsenal-16.png",
+          "position": "—"
+        },
+        {
+          "id": "arsenal-17",
+          "name": "Grimaldo",
+          "club": "arsenal",
+          "image": "assets/players/arsenal-17.png",
+          "position": "—"
+        },
+        {
+          "id": "arsenal-18",
+          "name": "Wan-Bissaka",
+          "club": "arsenal",
+          "image": "assets/players/arsenal-18.png",
+          "position": "—"
+        },
+        {
+          "id": "arsenal-19",
+          "name": "Huijsen",
+          "club": "arsenal",
+          "image": "assets/players/arsenal-19.png",
+          "position": "—"
+        },
+        {
+          "id": "arsenal-20",
+          "name": "Bassey",
+          "club": "arsenal",
+          "image": "assets/players/arsenal-20.png",
+          "position": "—"
+        },
+        {
+          "id": "arsenal-21",
+          "name": "Gabriel",
+          "club": "arsenal",
+          "image": "assets/players/arsenal-21.png",
+          "position": "—"
+        },
+        {
+          "id": "arsenal-22",
+          "name": "Jonathan Tah",
+          "club": "arsenal",
+          "image": "assets/players/arsenal-22.png",
+          "position": "—"
+        },
+        {
+          "id": "arsenal-23",
+          "name": "Seaman",
+          "club": "arsenal",
+          "image": "assets/players/arsenal-23.png",
+          "position": "GK"
+        }
+      ],
+      "managerId": null
+    },
+    {
+      "name": "Manchester United",
+      "logo": "assets/clubs/manchester-united.png",
+      "id": "manchester-united",
+      "players": [
+        {
+          "id": "manchester-united-01",
+          "name": "Ronaldo",
+          "club": "manchester-united",
+          "image": "assets/players/manchester-united-01.png",
+          "position": "—"
+        },
+        {
+          "id": "manchester-united-02",
+          "name": "Massaro",
+          "club": "manchester-united",
+          "image": "assets/players/manchester-united-02.png",
+          "position": "—"
+        },
+        {
+          "id": "manchester-united-03",
+          "name": "Diego Forlán",
+          "club": "manchester-united",
+          "image": "assets/players/manchester-united-03.png",
+          "position": "—"
+        },
+        {
+          "id": "manchester-united-04",
+          "name": "Wayne Rooney",
+          "club": "manchester-united",
+          "image": "assets/players/manchester-united-04.png",
+          "position": "—"
+        },
+        {
+          "id": "manchester-united-05",
+          "name": "João Felix",
+          "club": "manchester-united",
+          "image": "assets/players/manchester-united-05.png",
+          "position": "—"
+        },
+        {
+          "id": "manchester-united-06",
+          "name": "Lamine Yamal",
+          "club": "manchester-united",
+          "image": "assets/players/manchester-united-06.png",
+          "position": "—"
+        },
+        {
+          "id": "manchester-united-07",
+          "name": "Olise",
+          "club": "manchester-united",
+          "image": "assets/players/manchester-united-07.png",
+          "position": "—"
+        },
+        {
+          "id": "manchester-united-08",
+          "name": "Donadoni",
+          "club": "manchester-united",
+          "image": "assets/players/manchester-united-08.png",
+          "position": "—"
+        },
+        {
+          "id": "manchester-united-09",
+          "name": "Mbeumo",
+          "club": "manchester-united",
+          "image": "assets/players/manchester-united-09.png",
+          "position": "—"
+        },
+        {
+          "id": "manchester-united-10",
+          "name": "Cunha",
+          "club": "manchester-united",
+          "image": "assets/players/manchester-united-10.png",
+          "position": "—"
+        },
+        {
+          "id": "manchester-united-11",
+          "name": "Rabiot",
+          "club": "manchester-united",
+          "image": "assets/players/manchester-united-11.png",
+          "position": "—"
+        },
+        {
+          "id": "manchester-united-12",
+          "name": "Vitinha",
+          "club": "manchester-united",
+          "image": "assets/players/manchester-united-12.png",
+          "position": "—"
+        },
+        {
+          "id": "manchester-united-13",
+          "name": "Paul Scholes",
+          "club": "manchester-united",
+          "image": "assets/players/manchester-united-13.png",
+          "position": "—"
+        },
+        {
+          "id": "manchester-united-14",
+          "name": "Rijkaard",
+          "club": "manchester-united",
+          "image": "assets/players/manchester-united-14.png",
+          "position": "—"
+        },
+        {
+          "id": "manchester-united-15",
+          "name": "Nuno Mendes",
+          "club": "manchester-united",
+          "image": "assets/players/manchester-united-15.png",
+          "position": "—"
+        },
+        {
+          "id": "manchester-united-16",
+          "name": "Trent Alexander-Arnold",
+          "club": "manchester-united",
+          "image": "assets/players/manchester-united-16.png",
+          "position": "—"
+        },
+        {
+          "id": "manchester-united-17",
+          "name": "Laporte",
+          "club": "manchester-united",
+          "image": "assets/players/manchester-united-17.png",
+          "position": "—"
+        },
+        {
+          "id": "manchester-united-18",
+          "name": "Rio Ferdinand",
+          "club": "manchester-united",
+          "image": "assets/players/manchester-united-18.png",
+          "position": "—"
+        },
+        {
+          "id": "manchester-united-19",
+          "name": "Virgil van Dijk",
+          "club": "manchester-united",
+          "image": "assets/players/manchester-united-19.png",
+          "position": "—"
+        },
+        {
+          "id": "manchester-united-20",
+          "name": "Saliba",
+          "club": "manchester-united",
+          "image": "assets/players/manchester-united-20.png",
+          "position": "—"
+        },
+        {
+          "id": "manchester-united-21",
+          "name": "Jose Maria Gimenez",
+          "club": "manchester-united",
+          "image": "assets/players/manchester-united-21.png",
+          "position": "—"
+        },
+        {
+          "id": "manchester-united-22",
+          "name": "Lammens",
+          "club": "manchester-united",
+          "image": "assets/players/manchester-united-22.png",
+          "position": "—"
+        },
+        {
+          "id": "manchester-united-23",
+          "name": "Szczęsny",
+          "club": "manchester-united",
+          "image": "assets/players/manchester-united-23.png",
+          "position": "GK"
+        }
+      ],
+      "managerId": null
+    },
+    {
+      "name": "Real Madrid",
+      "logo": "assets/clubs/real-madrid.png",
+      "id": "real-madrid",
+      "players": [
+        {
+          "id": "real-madrid-01",
+          "name": "Batistuta",
+          "club": "real-madrid",
+          "image": "assets/players/real-madrid-01.png",
+          "position": "—"
+        },
+        {
+          "id": "real-madrid-02",
+          "name": "Mbappé",
+          "club": "real-madrid",
+          "image": "assets/players/real-madrid-02.png",
+          "position": "—"
+        },
+        {
+          "id": "real-madrid-03",
+          "name": "Koller",
+          "club": "real-madrid",
+          "image": "assets/players/real-madrid-03.png",
+          "position": "—"
+        },
+        {
+          "id": "real-madrid-04",
+          "name": "Arda Güler",
+          "club": "real-madrid",
+          "image": "assets/players/real-madrid-04.png",
+          "position": "—"
+        },
+        {
+          "id": "real-madrid-05",
+          "name": "Rummenigge",
+          "club": "real-madrid",
+          "image": "assets/players/real-madrid-05.png",
+          "position": "—"
+        },
+        {
+          "id": "real-madrid-06",
+          "name": "Maradona",
+          "club": "real-madrid",
+          "image": "assets/players/real-madrid-06.png",
+          "position": "—"
+        },
+        {
+          "id": "real-madrid-07",
+          "name": "Neymar",
+          "club": "real-madrid",
+          "image": "assets/players/real-madrid-07.png",
+          "position": "—"
+        },
+        {
+          "id": "real-madrid-08",
+          "name": "Ronaldinho",
+          "club": "real-madrid",
+          "image": "assets/players/real-madrid-08.png",
+          "position": "—"
+        },
+        {
+          "id": "real-madrid-09",
+          "name": "Sadio Mane",
+          "club": "real-madrid",
+          "image": "assets/players/real-madrid-09.png",
+          "position": "—"
+        },
+        {
+          "id": "real-madrid-10",
+          "name": "Musiala",
+          "club": "real-madrid",
+          "image": "assets/players/real-madrid-10.png",
+          "position": "—"
+        },
+        {
+          "id": "real-madrid-11",
+          "name": "Ibrahim Maza",
+          "club": "real-madrid",
+          "image": "assets/players/real-madrid-11.png",
+          "position": "—"
+        },
+        {
+          "id": "real-madrid-12",
+          "name": "Xabi Alonso",
+          "club": "real-madrid",
+          "image": "assets/players/real-madrid-12.png",
+          "position": "—"
+        },
+        {
+          "id": "real-madrid-13",
+          "name": "Alexis Mac Allister",
+          "club": "real-madrid",
+          "image": "assets/players/real-madrid-13.png",
+          "position": "—"
+        },
+        {
+          "id": "real-madrid-14",
+          "name": "Rodri",
+          "club": "real-madrid",
+          "image": "assets/players/real-madrid-14.png",
+          "position": "—"
+        },
+        {
+          "id": "real-madrid-15",
+          "name": "Patrick Vieira",
+          "club": "real-madrid",
+          "image": "assets/players/real-madrid-15.png",
+          "position": "—"
+        },
+        {
+          "id": "real-madrid-16",
+          "name": "Marcelo",
+          "club": "real-madrid",
+          "image": "assets/players/real-madrid-16.png",
+          "position": "—"
+        },
+        {
+          "id": "real-madrid-17",
+          "name": "Costacurta",
+          "club": "real-madrid",
+          "image": "assets/players/real-madrid-17.png",
+          "position": "—"
+        },
+        {
+          "id": "real-madrid-18",
+          "name": "Hakimi",
+          "club": "real-madrid",
+          "image": "assets/players/real-madrid-18.png",
+          "position": "—"
+        },
+        {
+          "id": "real-madrid-19",
+          "name": "Bastoni",
+          "club": "real-madrid",
+          "image": "assets/players/real-madrid-19.png",
+          "position": "—"
+        },
+        {
+          "id": "real-madrid-20",
+          "name": "Beckenbauer",
+          "club": "real-madrid",
+          "image": "assets/players/real-madrid-20.png",
+          "position": "—"
+        },
+        {
+          "id": "real-madrid-21",
+          "name": "Gvardiol",
+          "club": "real-madrid",
+          "image": "assets/players/real-madrid-21.png",
+          "position": "—"
+        },
+        {
+          "id": "real-madrid-22",
+          "name": "William Pacho",
+          "club": "real-madrid",
+          "image": "assets/players/real-madrid-22.png",
+          "position": "—"
+        },
+        {
+          "id": "real-madrid-23",
+          "name": "Diogo Costa",
+          "club": "real-madrid",
+          "image": "assets/players/real-madrid-23.png",
+          "position": "GK"
+        }
+      ],
+      "managerId": null
+    },
+    {
+      "name": "AC Milan",
+      "logo": "assets/clubs/ac-milan.png",
+      "id": "ac-milan",
+      "players": [
+        {
+          "id": "ac-milan-01",
+          "name": "Aubameyang",
+          "club": "ac-milan",
+          "image": "assets/players/ac-milan-01.png",
+          "position": "—"
+        },
+        {
+          "id": "ac-milan-02",
+          "name": "Van Basten",
+          "club": "ac-milan",
+          "image": "assets/players/ac-milan-02.png",
+          "position": "—"
+        },
+        {
+          "id": "ac-milan-03",
+          "name": "Harry Kane",
+          "club": "ac-milan",
+          "image": "assets/players/ac-milan-03.png",
+          "position": "—"
+        },
+        {
+          "id": "ac-milan-04",
+          "name": "Dusan Vlahovic",
+          "club": "ac-milan",
+          "image": "assets/players/ac-milan-04.png",
+          "position": "—"
+        },
+        {
+          "id": "ac-milan-05",
+          "name": "Dennis Bergkamp",
+          "club": "ac-milan",
+          "image": "assets/players/ac-milan-05.png",
+          "position": "—"
+        },
+        {
+          "id": "ac-milan-06",
+          "name": "Bruno",
+          "club": "ac-milan",
+          "image": "assets/players/ac-milan-06.png",
+          "position": "—"
+        },
+        {
+          "id": "ac-milan-07",
+          "name": "Uli Hoeneß",
+          "club": "ac-milan",
+          "image": "assets/players/ac-milan-07.png",
+          "position": "—"
+        },
+        {
+          "id": "ac-milan-08",
+          "name": "Frank Ribèry",
+          "club": "ac-milan",
+          "image": "assets/players/ac-milan-08.png",
+          "position": "—"
+        },
+        {
+          "id": "ac-milan-09",
+          "name": "Phil Foden",
+          "club": "ac-milan",
+          "image": "assets/players/ac-milan-09.png",
+          "position": "—"
+        },
+        {
+          "id": "ac-milan-10",
+          "name": "Gavi",
+          "club": "ac-milan",
+          "image": "assets/players/ac-milan-10.png",
+          "position": "—"
+        },
+        {
+          "id": "ac-milan-11",
+          "name": "Gerrard",
+          "club": "ac-milan",
+          "image": "assets/players/ac-milan-11.png",
+          "position": "—"
+        },
+        {
+          "id": "ac-milan-12",
+          "name": "Jack Wilshere",
+          "club": "ac-milan",
+          "image": "assets/players/ac-milan-12.png",
+          "position": "—"
+        },
+        {
+          "id": "ac-milan-13",
+          "name": "Ødegaard",
+          "club": "ac-milan",
+          "image": "assets/players/ac-milan-13.png",
+          "position": "—"
+        },
+        {
+          "id": "ac-milan-14",
+          "name": "Pedro Neto",
+          "club": "ac-milan",
+          "image": "assets/players/ac-milan-14.png",
+          "position": "—"
+        },
+        {
+          "id": "ac-milan-15",
+          "name": "Seedorf",
+          "club": "ac-milan",
+          "image": "assets/players/ac-milan-15.png",
+          "position": "—"
+        },
+        {
+          "id": "ac-milan-16",
+          "name": "Fabinho",
+          "club": "ac-milan",
+          "image": "assets/players/ac-milan-16.png",
+          "position": "—"
+        },
+        {
+          "id": "ac-milan-17",
+          "name": "Noussair Mazraoui",
+          "club": "ac-milan",
+          "image": "assets/players/ac-milan-17.png",
+          "position": "—"
+        },
+        {
+          "id": "ac-milan-18",
+          "name": "Giovanni Di Lorenzo",
+          "club": "ac-milan",
+          "image": "assets/players/ac-milan-18.png",
+          "position": "—"
+        },
+        {
+          "id": "ac-milan-19",
+          "name": "Tony Adams",
+          "club": "ac-milan",
+          "image": "assets/players/ac-milan-19.png",
+          "position": "—"
+        },
+        {
+          "id": "ac-milan-20",
+          "name": "Guéhi",
+          "club": "ac-milan",
+          "image": "assets/players/ac-milan-20.png",
+          "position": "—"
+        },
+        {
+          "id": "ac-milan-21",
+          "name": "Marquinhos",
+          "club": "ac-milan",
+          "image": "assets/players/ac-milan-21.png",
+          "position": "—"
+        },
+        {
+          "id": "ac-milan-22",
+          "name": "Emmanuel Agbadou",
+          "club": "ac-milan",
+          "image": "assets/players/ac-milan-22.png",
+          "position": "—"
+        },
+        {
+          "id": "ac-milan-23",
+          "name": "Iker Casillas",
+          "club": "ac-milan",
+          "image": "assets/players/ac-milan-23.png",
+          "position": "GK"
+        }
+      ],
+      "managerId": null
+    },
+    {
+      "name": "Barcelona",
+      "logo": "assets/clubs/barcelona.png",
+      "id": "barcelona",
+      "players": [
+        {
+          "id": "barcelona-01",
+          "name": "Drogba",
+          "club": "barcelona",
+          "image": "assets/players/barcelona-01.png",
+          "position": "—"
+        },
+        {
+          "id": "barcelona-02",
+          "name": "Kai Havertz",
+          "club": "barcelona",
+          "image": "assets/players/barcelona-02.png",
+          "position": "—"
+        },
+        {
+          "id": "barcelona-03",
+          "name": "Sunil Chhetri",
+          "club": "barcelona",
+          "image": "assets/players/barcelona-03.png",
+          "position": "—"
+        },
+        {
+          "id": "barcelona-04",
+          "name": "Shevchenko",
+          "club": "barcelona",
+          "image": "assets/players/barcelona-04.png",
+          "position": "—"
+        },
+        {
+          "id": "barcelona-05",
+          "name": "Anthony Gordon",
+          "club": "barcelona",
+          "image": "assets/players/barcelona-05.png",
+          "position": "—"
+        },
+        {
+          "id": "barcelona-06",
+          "name": "Luis Díaz",
+          "club": "barcelona",
+          "image": "assets/players/barcelona-06.png",
+          "position": "—"
+        },
+        {
+          "id": "barcelona-07",
+          "name": "Saka",
+          "club": "barcelona",
+          "image": "assets/players/barcelona-07.png",
+          "position": "—"
+        },
+        {
+          "id": "barcelona-08",
+          "name": "Mohamed Salah",
+          "club": "barcelona",
+          "image": "assets/players/barcelona-08.png",
+          "position": "—"
+        },
+        {
+          "id": "barcelona-09",
+          "name": "Messi",
+          "club": "barcelona",
+          "image": "assets/players/barcelona-09.png",
+          "position": "—"
+        },
+        {
+          "id": "barcelona-10",
+          "name": "Jude Bellingham",
+          "club": "barcelona",
+          "image": "assets/players/barcelona-10.png",
+          "position": "—"
+        },
+        {
+          "id": "barcelona-11",
+          "name": "Kaká",
+          "club": "barcelona",
+          "image": "assets/players/barcelona-11.png",
+          "position": "—"
+        },
+        {
+          "id": "barcelona-12",
+          "name": "Modrić",
+          "club": "barcelona",
+          "image": "assets/players/barcelona-12.png",
+          "position": "—"
+        },
+        {
+          "id": "barcelona-13",
+          "name": "Pedri",
+          "club": "barcelona",
+          "image": "assets/players/barcelona-13.png",
+          "position": "—"
+        },
+        {
+          "id": "barcelona-14",
+          "name": "Orkun Kökçü",
+          "club": "barcelona",
+          "image": "assets/players/barcelona-14.png",
+          "position": "—"
+        },
+        {
+          "id": "barcelona-15",
+          "name": "Beckham",
+          "club": "barcelona",
+          "image": "assets/players/barcelona-15.png",
+          "position": "—"
+        },
+        {
+          "id": "barcelona-16",
+          "name": "N'Golo Kanté",
+          "club": "barcelona",
+          "image": "assets/players/barcelona-16.png",
+          "position": "—"
+        },
+        {
+          "id": "barcelona-17",
+          "name": "Emmanuel Petit",
+          "club": "barcelona",
+          "image": "assets/players/barcelona-17.png",
+          "position": "—"
+        },
+        {
+          "id": "barcelona-18",
+          "name": "Calafiori",
+          "club": "barcelona",
+          "image": "assets/players/barcelona-18.png",
+          "position": "—"
+        },
+        {
+          "id": "barcelona-19",
+          "name": "Cafu",
+          "club": "barcelona",
+          "image": "assets/players/barcelona-19.png",
+          "position": "—"
+        },
+        {
+          "id": "barcelona-20",
+          "name": "Van Buyten",
+          "club": "barcelona",
+          "image": "assets/players/barcelona-20.png",
+          "position": "—"
+        },
+        {
+          "id": "barcelona-21",
+          "name": "Akanji",
+          "club": "barcelona",
+          "image": "assets/players/barcelona-21.png",
+          "position": "—"
+        },
+        {
+          "id": "barcelona-22",
+          "name": "Cubarsí",
+          "club": "barcelona",
+          "image": "assets/players/barcelona-22.png",
+          "position": "—"
+        },
+        {
+          "id": "barcelona-23",
+          "name": "Courtois",
+          "club": "barcelona",
+          "image": "assets/players/barcelona-23.png",
+          "position": "GK"
+        }
+      ],
+      "managerId": null
+    },
+    {
+      "name": "Bayern Munich",
+      "logo": "assets/clubs/bayern-munich.png",
+      "id": "bayern-munich",
+      "players": [
+        {
+          "id": "bayern-munich-01",
+          "name": "Fernando Torres",
+          "club": "bayern-munich",
+          "image": "assets/players/bayern-munich-01.png",
+          "position": "—"
+        },
+        {
+          "id": "bayern-munich-02",
+          "name": "Hristo Stoichkov",
+          "club": "bayern-munich",
+          "image": "assets/players/bayern-munich-02.png",
+          "position": "—"
+        },
+        {
+          "id": "bayern-munich-03",
+          "name": "Berbatov",
+          "club": "bayern-munich",
+          "image": "assets/players/bayern-munich-03.png",
+          "position": "—"
+        },
+        {
+          "id": "bayern-munich-04",
+          "name": "Michael Owen",
+          "club": "bayern-munich",
+          "image": "assets/players/bayern-munich-04.png",
+          "position": "—"
+        },
+        {
+          "id": "bayern-munich-05",
+          "name": "Victor Osimhen",
+          "club": "bayern-munich",
+          "image": "assets/players/bayern-munich-05.png",
+          "position": "—"
+        },
+        {
+          "id": "bayern-munich-06",
+          "name": "Khvicha Kvaratskhelia",
+          "club": "bayern-munich",
+          "image": "assets/players/bayern-munich-06.png",
+          "position": "—"
+        },
+        {
+          "id": "bayern-munich-07",
+          "name": "Eden Hazard",
+          "club": "bayern-munich",
+          "image": "assets/players/bayern-munich-07.png",
+          "position": "—"
+        },
+        {
+          "id": "bayern-munich-08",
+          "name": "Raphinha",
+          "club": "bayern-munich",
+          "image": "assets/players/bayern-munich-08.png",
+          "position": "—"
+        },
+        {
+          "id": "bayern-munich-09",
+          "name": "Dragan Stojković",
+          "club": "bayern-munich",
+          "image": "assets/players/bayern-munich-09.png",
+          "position": "—"
+        },
+        {
+          "id": "bayern-munich-10",
+          "name": "De Bruyne",
+          "club": "bayern-munich",
+          "image": "assets/players/bayern-munich-10.png",
+          "position": "—"
+        },
+        {
+          "id": "bayern-munich-11",
+          "name": "Iniesta",
+          "club": "bayern-munich",
+          "image": "assets/players/bayern-munich-11.png",
+          "position": "—"
+        },
+        {
+          "id": "bayern-munich-12",
+          "name": "Henderson",
+          "club": "bayern-munich",
+          "image": "assets/players/bayern-munich-12.png",
+          "position": "—"
+        },
+        {
+          "id": "bayern-munich-13",
+          "name": "Gravenberch",
+          "club": "bayern-munich",
+          "image": "assets/players/bayern-munich-13.png",
+          "position": "—"
+        },
+        {
+          "id": "bayern-munich-14",
+          "name": "Bernardo Silva",
+          "club": "bayern-munich",
+          "image": "assets/players/bayern-munich-14.png",
+          "position": "—"
+        },
+        {
+          "id": "bayern-munich-15",
+          "name": "Rúben Neves",
+          "club": "bayern-munich",
+          "image": "assets/players/bayern-munich-15.png",
+          "position": "—"
+        },
+        {
+          "id": "bayern-munich-16",
+          "name": "Roberto Carlos",
+          "club": "bayern-munich",
+          "image": "assets/players/bayern-munich-16.png",
+          "position": "—"
+        },
+        {
+          "id": "bayern-munich-17",
+          "name": "Javier Zanetti",
+          "club": "bayern-munich",
+          "image": "assets/players/bayern-munich-17.png",
+          "position": "—"
+        },
+        {
+          "id": "bayern-munich-18",
+          "name": "Koundé",
+          "club": "bayern-munich",
+          "image": "assets/players/bayern-munich-18.png",
+          "position": "—"
+        },
+        {
+          "id": "bayern-munich-19",
+          "name": "Cannavaro",
+          "club": "bayern-munich",
+          "image": "assets/players/bayern-munich-19.png",
+          "position": "—"
+        },
+        {
+          "id": "bayern-munich-20",
+          "name": "Rúben Dias",
+          "club": "bayern-munich",
+          "image": "assets/players/bayern-munich-20.png",
+          "position": "—"
+        },
+        {
+          "id": "bayern-munich-21",
+          "name": "Éder Militão",
+          "club": "bayern-munich",
+          "image": "assets/players/bayern-munich-21.png",
+          "position": "—"
+        },
+        {
+          "id": "bayern-munich-22",
+          "name": "De Ligt",
+          "club": "bayern-munich",
+          "image": "assets/players/bayern-munich-22.png",
+          "position": "—"
+        },
+        {
+          "id": "bayern-munich-23",
+          "name": "Oliver Kahn",
+          "club": "bayern-munich",
+          "image": "assets/players/bayern-munich-23.png",
+          "position": "GK"
+        }
+      ],
+      "managerId": null
+    }
+  ],
+  "managers": [
+    {
+      "id": "manager-01",
+      "name": "Jurgen klopp",
+      "image": "assets/managers/manager-01.png"
+    },
+    {
+      "id": "manager-02",
+      "name": "arsene wenger",
+      "image": "assets/managers/manager-02.png"
+    },
+    {
+      "id": "manager-03",
+      "name": "jose Mourinho",
+      "image": "assets/managers/manager-03.png"
+    },
+    {
+      "id": "manager-04",
+      "name": "ruben amorim",
+      "image": "assets/managers/manager-04.png"
+    },
+    {
+      "id": "manager-05",
+      "name": "deschamps",
+      "image": "assets/managers/manager-05.png"
+    },
+    {
+      "id": "manager-06",
+      "name": "roberto Martinez",
+      "image": "assets/managers/manager-06.png"
+    },
+    {
+      "id": "manager-07",
+      "name": "fabio capello",
+      "image": "assets/managers/manager-07.png"
+    },
+    {
+      "id": "manager-08",
+      "name": "frank Lampard",
+      "image": "assets/managers/manager-08.png"
+    },
+    {
+      "id": "manager-09",
+      "name": "hansi flick",
+      "image": "assets/managers/manager-09.png"
+    },
+    {
+      "id": "manager-10",
+      "name": "mikel arteta",
+      "image": "assets/managers/manager-10.png"
+    },
+    {
+      "id": "manager-11",
+      "name": "beckenbaeur",
+      "image": "assets/managers/manager-11.png"
+    },
+    {
+      "id": "manager-12",
+      "name": "Cesc fabrigas",
+      "image": "assets/managers/manager-12.png"
+    }
+  ],
+  "fixtures": [
+    {
+      "id": 1,
+      "leg": "First Leg",
+      "home": "bayern-munich",
+      "away": "real-madrid",
+      "stadium": "Allianz Arena",
+      "status": "Upcoming",
+      "date": "",
+      "homeScore": null,
+      "awayScore": null,
+      "goals": [],
+      "ratings": {},
+      "saves": {},
+      "commentary": ""
+    },
+    {
+      "id": 2,
+      "leg": "First Leg",
+      "home": "manchester-united",
+      "away": "arsenal",
+      "stadium": "Old Trafford",
+      "status": "Upcoming",
+      "date": "",
+      "homeScore": null,
+      "awayScore": null,
+      "goals": [],
+      "ratings": {},
+      "saves": {},
+      "commentary": ""
+    },
+    {
+      "id": 3,
+      "leg": "First Leg",
+      "home": "real-madrid",
+      "away": "barcelona",
+      "stadium": "Santiago Bernabéu",
+      "status": "Upcoming",
+      "date": "",
+      "homeScore": null,
+      "awayScore": null,
+      "goals": [],
+      "ratings": {},
+      "saves": {},
+      "commentary": ""
+    },
+    {
+      "id": 4,
+      "leg": "First Leg",
+      "home": "arsenal",
+      "away": "ac-milan",
+      "stadium": "Emirates Stadium",
+      "status": "Upcoming",
+      "date": "",
+      "homeScore": null,
+      "awayScore": null,
+      "goals": [],
+      "ratings": {},
+      "saves": {},
+      "commentary": ""
+    },
+    {
+      "id": 5,
+      "leg": "First Leg",
+      "home": "barcelona",
+      "away": "bayern-munich",
+      "stadium": "Spotify Camp Nou",
+      "status": "Upcoming",
+      "date": "",
+      "homeScore": null,
+      "awayScore": null,
+      "goals": [],
+      "ratings": {},
+      "saves": {},
+      "commentary": ""
+    },
+    {
+      "id": 6,
+      "leg": "First Leg",
+      "home": "real-madrid",
+      "away": "manchester-united",
+      "stadium": "Santiago Bernabéu",
+      "status": "Upcoming",
+      "date": "",
+      "homeScore": null,
+      "awayScore": null,
+      "goals": [],
+      "ratings": {},
+      "saves": {},
+      "commentary": ""
+    },
+    {
+      "id": 7,
+      "leg": "First Leg",
+      "home": "bayern-munich",
+      "away": "arsenal",
+      "stadium": "Allianz Arena",
+      "status": "Upcoming",
+      "date": "",
+      "homeScore": null,
+      "awayScore": null,
+      "goals": [],
+      "ratings": {},
+      "saves": {},
+      "commentary": ""
+    },
+    {
+      "id": 8,
+      "leg": "First Leg",
+      "home": "ac-milan",
+      "away": "barcelona",
+      "stadium": "San Siro",
+      "status": "Upcoming",
+      "date": "",
+      "homeScore": null,
+      "awayScore": null,
+      "goals": [],
+      "ratings": {},
+      "saves": {},
+      "commentary": ""
+    },
+    {
+      "id": 9,
+      "leg": "First Leg",
+      "home": "manchester-united",
+      "away": "bayern-munich",
+      "stadium": "Old Trafford",
+      "status": "Upcoming",
+      "date": "",
+      "homeScore": null,
+      "awayScore": null,
+      "goals": [],
+      "ratings": {},
+      "saves": {},
+      "commentary": ""
+    },
+    {
+      "id": 10,
+      "leg": "First Leg",
+      "home": "ac-milan",
+      "away": "real-madrid",
+      "stadium": "San Siro",
+      "status": "Upcoming",
+      "date": "",
+      "homeScore": null,
+      "awayScore": null,
+      "goals": [],
+      "ratings": {},
+      "saves": {},
+      "commentary": ""
+    },
+    {
+      "id": 11,
+      "leg": "First Leg",
+      "home": "barcelona",
+      "away": "manchester-united",
+      "stadium": "Spotify Camp Nou",
+      "status": "Upcoming",
+      "date": "",
+      "homeScore": null,
+      "awayScore": null,
+      "goals": [],
+      "ratings": {},
+      "saves": {},
+      "commentary": ""
+    },
+    {
+      "id": 12,
+      "leg": "First Leg",
+      "home": "real-madrid",
+      "away": "arsenal",
+      "stadium": "Santiago Bernabéu",
+      "status": "Upcoming",
+      "date": "",
+      "homeScore": null,
+      "awayScore": null,
+      "goals": [],
+      "ratings": {},
+      "saves": {},
+      "commentary": ""
+    },
+    {
+      "id": 13,
+      "leg": "First Leg",
+      "home": "bayern-munich",
+      "away": "ac-milan",
+      "stadium": "Allianz Arena",
+      "status": "Upcoming",
+      "date": "",
+      "homeScore": null,
+      "awayScore": null,
+      "goals": [],
+      "ratings": {},
+      "saves": {},
+      "commentary": ""
+    },
+    {
+      "id": 14,
+      "leg": "First Leg",
+      "home": "arsenal",
+      "away": "barcelona",
+      "stadium": "Emirates Stadium",
+      "status": "Upcoming",
+      "date": "",
+      "homeScore": null,
+      "awayScore": null,
+      "goals": [],
+      "ratings": {},
+      "saves": {},
+      "commentary": ""
+    },
+    {
+      "id": 15,
+      "leg": "First Leg",
+      "home": "manchester-united",
+      "away": "ac-milan",
+      "stadium": "Old Trafford",
+      "status": "Upcoming",
+      "date": "",
+      "homeScore": null,
+      "awayScore": null,
+      "goals": [],
+      "ratings": {},
+      "saves": {},
+      "commentary": ""
+    },
+    {
+      "id": 16,
+      "leg": "Second Leg",
+      "home": "barcelona",
+      "away": "arsenal",
+      "stadium": "Spotify Camp Nou",
+      "status": "Upcoming",
+      "date": "",
+      "homeScore": null,
+      "awayScore": null,
+      "goals": [],
+      "ratings": {},
+      "saves": {},
+      "commentary": ""
+    },
+    {
+      "id": 17,
+      "leg": "Second Leg",
+      "home": "real-madrid",
+      "away": "ac-milan",
+      "stadium": "Santiago Bernabéu",
+      "status": "Upcoming",
+      "date": "",
+      "homeScore": null,
+      "awayScore": null,
+      "goals": [],
+      "ratings": {},
+      "saves": {},
+      "commentary": ""
+    },
+    {
+      "id": 18,
+      "leg": "Second Leg",
+      "home": "arsenal",
+      "away": "manchester-united",
+      "stadium": "Emirates Stadium",
+      "status": "Upcoming",
+      "date": "",
+      "homeScore": null,
+      "awayScore": null,
+      "goals": [],
+      "ratings": {},
+      "saves": {},
+      "commentary": ""
+    },
+    {
+      "id": 19,
+      "leg": "Second Leg",
+      "home": "bayern-munich",
+      "away": "ac-milan",
+      "stadium": "Allianz Arena",
+      "status": "Upcoming",
+      "date": "",
+      "homeScore": null,
+      "awayScore": null,
+      "goals": [],
+      "ratings": {},
+      "saves": {},
+      "commentary": ""
+    },
+    {
+      "id": 20,
+      "leg": "Second Leg",
+      "home": "real-madrid",
+      "away": "arsenal",
+      "stadium": "Santiago Bernabéu",
+      "status": "Upcoming",
+      "date": "",
+      "homeScore": null,
+      "awayScore": null,
+      "goals": [],
+      "ratings": {},
+      "saves": {},
+      "commentary": ""
+    },
+    {
+      "id": 21,
+      "leg": "Second Leg",
+      "home": "ac-milan",
+      "away": "barcelona",
+      "stadium": "San Siro",
+      "status": "Upcoming",
+      "date": "",
+      "homeScore": null,
+      "awayScore": null,
+      "goals": [],
+      "ratings": {},
+      "saves": {},
+      "commentary": ""
+    },
+    {
+      "id": 22,
+      "leg": "Second Leg",
+      "home": "arsenal",
+      "away": "bayern-munich",
+      "stadium": "Emirates Stadium",
+      "status": "Upcoming",
+      "date": "",
+      "homeScore": null,
+      "awayScore": null,
+      "goals": [],
+      "ratings": {},
+      "saves": {},
+      "commentary": ""
+    },
+    {
+      "id": 23,
+      "leg": "Second Leg",
+      "home": "barcelona",
+      "away": "real-madrid",
+      "stadium": "Spotify Camp Nou",
+      "status": "Upcoming",
+      "date": "",
+      "homeScore": null,
+      "awayScore": null,
+      "goals": [],
+      "ratings": {},
+      "saves": {},
+      "commentary": ""
+    },
+    {
+      "id": 24,
+      "leg": "Second Leg",
+      "home": "manchester-united",
+      "away": "bayern-munich",
+      "stadium": "Old Trafford",
+      "status": "Upcoming",
+      "date": "",
+      "homeScore": null,
+      "awayScore": null,
+      "goals": [],
+      "ratings": {},
+      "saves": {},
+      "commentary": ""
+    },
+    {
+      "id": 25,
+      "leg": "Second Leg",
+      "home": "arsenal",
+      "away": "ac-milan",
+      "stadium": "Emirates Stadium",
+      "status": "Upcoming",
+      "date": "",
+      "homeScore": null,
+      "awayScore": null,
+      "goals": [],
+      "ratings": {},
+      "saves": {},
+      "commentary": ""
+    },
+    {
+      "id": 26,
+      "leg": "Second Leg",
+      "home": "manchester-united",
+      "away": "barcelona",
+      "stadium": "Old Trafford",
+      "status": "Upcoming",
+      "date": "",
+      "homeScore": null,
+      "awayScore": null,
+      "goals": [],
+      "ratings": {},
+      "saves": {},
+      "commentary": ""
+    },
+    {
+      "id": 27,
+      "leg": "Second Leg",
+      "home": "real-madrid",
+      "away": "bayern-munich",
+      "stadium": "Santiago Bernabéu",
+      "status": "Upcoming",
+      "date": "",
+      "homeScore": null,
+      "awayScore": null,
+      "goals": [],
+      "ratings": {},
+      "saves": {},
+      "commentary": ""
+    },
+    {
+      "id": 28,
+      "leg": "Second Leg",
+      "home": "ac-milan",
+      "away": "manchester-united",
+      "stadium": "San Siro",
+      "status": "Upcoming",
+      "date": "",
+      "homeScore": null,
+      "awayScore": null,
+      "goals": [],
+      "ratings": {},
+      "saves": {},
+      "commentary": ""
+    },
+    {
+      "id": 29,
+      "leg": "Second Leg",
+      "home": "barcelona",
+      "away": "bayern-munich",
+      "stadium": "Spotify Camp Nou",
+      "status": "Upcoming",
+      "date": "",
+      "homeScore": null,
+      "awayScore": null,
+      "goals": [],
+      "ratings": {},
+      "saves": {},
+      "commentary": ""
+    },
+    {
+      "id": 30,
+      "leg": "Second Leg",
+      "home": "manchester-united",
+      "away": "real-madrid",
+      "stadium": "Old Trafford",
+      "status": "Upcoming",
+      "date": "",
+      "homeScore": null,
+      "awayScore": null,
+      "goals": [],
+      "ratings": {},
+      "saves": {},
+      "commentary": ""
+    }
+  ],
+  "news": []
+}
